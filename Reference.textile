@@ -3,7 +3,7 @@ https://machinelearningmastery.com/how-to-identify-outliers-in-your-data/
 Outlier Modeling
 
 Outliers are extreme values that fall a long way outside of the other observations. For example, in a normal distribution, outliers may be values on the tails of the distribution.
-
+https://github.com/SoojungHong/Find-your-own-path
 The process of identifying outliers has many names in data mining and machine learning such as outlier mining, outlier modeling and novelty detection and anomaly detection.
 
 In his book Outlier Analysis (affiliate link), Aggarwal provides a useful taxonomy of outlier detection methods, as follows:
